@@ -1,0 +1,8 @@
+{
+  "name": "digital-wallet-simulator",
+  "version": "1.0.0",
+  "description": "Simulated digital wallet: deposits, withdrawals, transfers and transaction history. No real payments.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
